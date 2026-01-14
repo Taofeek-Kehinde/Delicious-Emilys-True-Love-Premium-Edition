@@ -1,0 +1,1 @@
+var _gameDisplayName="Delicious: Emily's True Love Premium Edition";var _domain="acer";try{var _gameDescription="Share in Emily's search for true happiness with a wonderful new chapter in the amazing series."}catch(e){var _gameDescription=""};
